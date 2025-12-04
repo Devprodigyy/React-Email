@@ -1,0 +1,6 @@
+/Mail - npm run dev
+/Mail/Server - npm run start
+
+
+.env
+RESEND_API_KEY=re_EeodrHcc_HP3wmDyRSNyW61aWnytYBSV1  
